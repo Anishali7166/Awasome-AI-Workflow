@@ -36,3 +36,16 @@ package-lock.json
 yarn.lock
 pnpm-lock.yaml
 npm-debug.log*
+
+# Private configs & keys
+.env*
+*.key
+*.pem
+*.p12
+*.cer
+*.crt
+*.pub
+*credentials*
+.npmrc
+.yarnrc
+.pypirc
