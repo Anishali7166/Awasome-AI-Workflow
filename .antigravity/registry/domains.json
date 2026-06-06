@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "project_type": "Universal",
+  "domains": {
+    "security": {
+      "name": "Security & Cryptography",
+      "description": "Rules and patterns for encryption, sandboxing, authentication, and privacy.",
+      "path": "security/"
+    },
+    "data": {
+      "name": "Data Systems & Storage",
+      "description": "Rules and patterns for databases, caching, state management, and serialization.",
+      "path": "data/"
+    },
+    "network": {
+      "name": "Network & Protocols",
+      "description": "Rules and patterns for APIs, RPC, WebSockets, and proxy tunneling.",
+      "path": "network/"
+    },
+    "ops": {
+      "name": "Operations & CI/CD",
+      "description": "Rules and patterns for builds, scripting, containers, logging, and backups.",
+      "path": "ops/"
+    },
+    "ai": {
+      "name": "Artificial Intelligence & Swarms",
+      "description": "Rules and patterns for LLMs, prompt compilation, RAG, and agentic workflows.",
+      "path": "ai/"
+    },
+    "ui_ux": {
+      "name": "User Interface & Experience",
+      "description": "Rules and patterns for visual components, layout, typography, and animations.",
+      "path": "ui_ux/"
+    },
+    "logic": {
+      "name": "Business Logic & Algorithms",
+      "description": "Rules and patterns for core application states, logic flows, and algorithms.",
+      "path": "logic/"
+    },
+    "testing": {
+      "name": "Testing & Simulation",
+      "description": "Rules and patterns for unit tests, integration tests, and environment simulation.",
+      "path": "testing/"
+    },
+    "docs": {
+      "name": "Documentation & Onboarding",
+      "description": "Rules and patterns for ADRs, runbooks, changelogs, and inline documentation.",
+      "path": "docs/"
+    },
+    "math": {
+      "name": "Mathematics & Geometry",
+      "description": "Rules and patterns for vector transformations, coordinate snapping, and math logic.",
+      "path": "math/"
+    }
+  }
+}
